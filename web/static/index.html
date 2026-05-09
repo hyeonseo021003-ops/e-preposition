@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-Pre-Positioning</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #1a1d26;
+      color: #e8ecf4;
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 12px;
+    }
+    h1 { font-size: 1.1rem; font-weight: 600; margin: 0 0 8px; }
+    .bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    input[type="number"] { width: 64px; padding: 6px; border-radius: 6px; border: 1px solid #444; background: #252a36; color: #eee; }
+    button {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: none;
+      background: #3d6ad6;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover { filter: brightness(1.08); }
+    #c {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 8px 32px rgba(0,0,0,.45);
+      background: #202433;
+    }
+    .hint { font-size: 0.85rem; color: #9aa3b5; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>E-Pre-Positioning (웹 시뮬)</h1>
+  <div class="bar">
+    <label title="합성 출입 로그(auth_week.jsonl)에서 몇 번째 줄인지. 0이 첫 번째 인증.">
+      로그 순번 <input type="number" id="ev" value="0" min="0" /></label>
+    <button type="button" id="go">불러오기 / 재생</button>
+  </div>
+  <canvas id="c" width="960" height="640"></canvas>
+  <p class="hint">
+    <strong>로그 순번</strong>은 가짜 출입 기록 파일에서 위에서부터 몇 번째인지(0부터). 번호 바꾸면 다른 날·다른 세대 시나리오가 나옵니다.
+    데이터는 <code>python -m e_preposition.scripts.generate_dataset</code> 로 만듭니다. 서버는 저장소 루트에서 <code>PYTHONPATH=.</code> 로 실행.
+  </p>
+  <script src="/static/sim.js?v=3"></script>
+</body>
+</html>

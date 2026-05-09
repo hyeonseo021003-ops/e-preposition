@@ -1,0 +1,302 @@
+[
+  {
+    "unit_id": "1013",
+    "floor": 10,
+    "auth_id": "a_a919476c80aacc26",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0712",
+    "floor": 7,
+    "auth_id": "a_97e3247c8190dc68",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0903",
+    "floor": 9,
+    "auth_id": "a_0b5b4fe59970d500",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1003",
+    "floor": 10,
+    "auth_id": "a_065471aca63476b2",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0312",
+    "floor": 3,
+    "auth_id": "a_280dd920905ec38f",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "0811",
+    "floor": 8,
+    "auth_id": "a_444d77f381b9a8fc",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0313",
+    "floor": 3,
+    "auth_id": "a_887f5b4103d0953d",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1902",
+    "floor": 19,
+    "auth_id": "a_82fbcb92c49ca24c",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0213",
+    "floor": 2,
+    "auth_id": "a_a6d503cd13b2bb05",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1402",
+    "floor": 14,
+    "auth_id": "a_00fcfcff2a04d605",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "0812",
+    "floor": 8,
+    "auth_id": "a_b97d2ca32c441b90",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "2005",
+    "floor": 20,
+    "auth_id": "a_e354758e343e519c",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0401",
+    "floor": 4,
+    "auth_id": "a_88afc19f96738765",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1002",
+    "floor": 10,
+    "auth_id": "a_a314ed90b78f0fc6",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0511",
+    "floor": 5,
+    "auth_id": "a_edf493eaf166c95f",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "1607",
+    "floor": 16,
+    "auth_id": "a_fd29d76dbdbcc39f",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "0506",
+    "floor": 5,
+    "auth_id": "a_1107d34ca2121fd0",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "0815",
+    "floor": 8,
+    "auth_id": "a_898bb16303889263",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1310",
+    "floor": 13,
+    "auth_id": "a_b041da03beb29713",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0209",
+    "floor": 2,
+    "auth_id": "a_b389afc0b1ace099",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0507",
+    "floor": 5,
+    "auth_id": "a_63da8963e074ae30",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1303",
+    "floor": 13,
+    "auth_id": "a_910accd6360344a4",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "1907",
+    "floor": 19,
+    "auth_id": "a_32a3fb37a4e8042d",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "0301",
+    "floor": 3,
+    "auth_id": "a_12598da5acf34c71",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "1207",
+    "floor": 12,
+    "auth_id": "a_76004159e112d1e3",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0913",
+    "floor": 9,
+    "auth_id": "a_3f109cb218031b4d",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0304",
+    "floor": 3,
+    "auth_id": "a_ddef83ea91a76b15",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0410",
+    "floor": 4,
+    "auth_id": "a_abcae3552521b8b4",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1306",
+    "floor": 13,
+    "auth_id": "a_cb0261520c0b5748",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "0501",
+    "floor": 5,
+    "auth_id": "a_1b5a67535741c1dd",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "1102",
+    "floor": 11,
+    "auth_id": "a_4224b1d0f4c1c44b",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0515",
+    "floor": 5,
+    "auth_id": "a_dd53ee03744c78fc",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "1004",
+    "floor": 10,
+    "auth_id": "a_d05440edd1220320",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1609",
+    "floor": 16,
+    "auth_id": "a_bdb8852f0fd91cf3",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "1904",
+    "floor": 19,
+    "auth_id": "a_8315185d7b36ae83",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0407",
+    "floor": 4,
+    "auth_id": "a_9b8be4600d9e31f1",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1214",
+    "floor": 12,
+    "auth_id": "a_7f101e55c62075a9",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1015",
+    "floor": 10,
+    "auth_id": "a_a1deb2f143c6addf",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "0908",
+    "floor": 9,
+    "auth_id": "a_16c5658094002988",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "2007",
+    "floor": 20,
+    "auth_id": "a_511c03b874cae8a3",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0914",
+    "floor": 9,
+    "auth_id": "a_b3bd19ede745da16",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0709",
+    "floor": 7,
+    "auth_id": "a_b3fd3adf380bf6d1",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1506",
+    "floor": 15,
+    "auth_id": "a_0d9062ac362edc69",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1008",
+    "floor": 10,
+    "auth_id": "a_fe9e0ec49b4472d4",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1202",
+    "floor": 12,
+    "auth_id": "a_6a4a7540147c4358",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "0909",
+    "floor": 9,
+    "auth_id": "a_2285be5caa888b91",
+    "age_bucket": "senior"
+  },
+  {
+    "unit_id": "1012",
+    "floor": 10,
+    "auth_id": "a_550d909be983123b",
+    "age_bucket": "mid"
+  },
+  {
+    "unit_id": "1905",
+    "floor": 19,
+    "auth_id": "a_0c177846b33c1df9",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0813",
+    "floor": 8,
+    "auth_id": "a_403004ffb1869898",
+    "age_bucket": "young"
+  },
+  {
+    "unit_id": "0404",
+    "floor": 4,
+    "auth_id": "a_4aab749c5149284f",
+    "age_bucket": "young"
+  }
+]
